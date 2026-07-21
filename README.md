@@ -1,0 +1,1 @@
+[![Java CI with Gradle](https://github.com/Fosya24/aqaDZ-4/actions/workflows/gradle.yml/badge.svg)](https://github.com/Fosya24/aqaDZ-4/actions/workflows/gradle.yml)
